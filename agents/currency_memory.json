@@ -1,0 +1,1 @@
+{"last_amount": "300", "last_from": "USD", "last_to": "JPY", "history": [{"query": "convert 100 USD to RMB", "amount": "100", "from": "USD", "to": "RMB", "result": 690.0}, {"query": "convert 100 USD to JPY", "amount": "100", "from": "USD", "to": "JPY", "result": 14731.007726000002}, {"query": "convert 300", "amount": "300", "from": "USD", "to": "JPY", "result": 44289.514803}]}
